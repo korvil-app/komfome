@@ -1,0 +1,4 @@
+# K-O.D no K-OMFOME — foco: comida, cardápio e delivery
+K-CHAMAR ia="K-OMFOME"
+K-EVOLUIR leve=sim sem-rolagem=sim faixa-topo=compacta
+K-SALVAR destino="sistema/" backup="Alfa" apagar=nunca duplicar=nunca
