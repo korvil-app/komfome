@@ -1,0 +1,10 @@
+{
+ "ia": "K-OMFOME",
+ "automacoes": [
+  {
+   "nome": "montar cardápio do dia e rota de entrega",
+   "quando": "sempre, em segundo plano",
+   "salva": "memoria/memoria.json"
+  }
+ ]
+}
