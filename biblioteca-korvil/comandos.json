@@ -1,0 +1,59 @@
+{
+  "ia": "K-OMFOME Delivery",
+  "repo": "komfome",
+  "nicho": "Peça comida em segundos",
+  "comandos": [
+    {
+      "nome": "Cardápios e restaurantes",
+      "tipo": "funciona-aqui"
+    },
+    {
+      "nome": "Pedido rápido",
+      "tipo": "funciona-aqui"
+    },
+    {
+      "nome": "Cálculo do pedido e entrega",
+      "tipo": "funciona-aqui"
+    },
+    {
+      "nome": "Recomendação de comida",
+      "tipo": "pronto-para-conectar-ou-chama-dona"
+    },
+    {
+      "nome": "Promoções do dia",
+      "tipo": "pronto-para-conectar-ou-chama-dona"
+    },
+    {
+      "nome": "Acompanhar entrega",
+      "tipo": "pronto-para-conectar-ou-chama-dona"
+    },
+    {
+      "nome": "Comida saudável do K-TP/K-ALMA",
+      "tipo": "pronto-para-conectar-ou-chama-dona"
+    },
+    {
+      "nome": "Cadastro de empresas de comida",
+      "tipo": "pronto-para-conectar-ou-chama-dona"
+    },
+    {
+      "nome": "Pagamento do pedido",
+      "tipo": "pronto-para-conectar-ou-chama-dona"
+    },
+    {
+      "nome": "Atendimento pela K-ONVERSA",
+      "tipo": "pronto-para-conectar-ou-chama-dona"
+    }
+  ],
+  "combinacoes": {
+    "pesquisa": "kbd",
+    "extracao": "klone",
+    "voz": "konversa",
+    "imagem_camera": "kor",
+    "edicao": "keditor",
+    "texto": "kai",
+    "construcao": "forja",
+    "automacao": "sok",
+    "memoria": "alfa",
+    "entrega": "omega"
+  }
+}
