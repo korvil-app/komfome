@@ -1,0 +1,1541 @@
+{
+  "versao": "2026-12-30.1",
+  "geradoEm": "2026-12-30T18:17:04.525468+00:00",
+  "sequencia": [
+    "alfa guarda e lembra",
+    "kai entende, decide e comanda",
+    "kbd monta logica e codigo",
+    "kor ve camera, tela e imagem",
+    "konversa fala, ouve e traduz",
+    "forja constroi e instala",
+    "omega executa e conclui",
+    "ktp treina todas",
+    "alfa aprende e atualiza os pesos"
+  ],
+  "mentalidade": [
+    "um dono por funcao, sem duplicar funcao, todas funcionando ao mesmo tempo combinadas",
+    "nunca apagar nem substituir versoes antigas; versao nova entra como arquivo novo",
+    "baixar arquivo completo e copiar codigo completo sempre visiveis, nunca travado",
+    "auto-save de tudo, sem botao de salvar",
+    "chaves e tokens so no cofre do aparelho, nunca em codigo, repo, download ou copia",
+    "nao mudar nada que KORVIL nao mandou mudar",
+    "so chamar de real o que foi testado; teste no aparelho dele e a prova",
+    "aprender com cada uso, ideia nova e correcao, atualizando indice, treino e pesos",
+    "nomes falados sem ponto nem traco: Kai, KBD, KOR, Sok, Kod"
+  ],
+  "repos": {
+    "alfa": {
+      "ia": "ALFA",
+      "funcao": "cerebro, memoria, fonte, backup e laboratorio",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "laboratorio/renderizador.html",
+        "prompt-master/",
+        "cerebro/",
+        "funcionamento-real/"
+      ]
+    },
+    "kai": {
+      "ia": "K-A.I",
+      "funcao": "pensamento, ideias e prompts, zero voz",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "prompt-master/index.html",
+        "funcionamento-real/"
+      ]
+    },
+    "kbd": {
+      "ia": "K-B.D",
+      "funcao": "logica, dados e codigo em todas as linguagens, incluindo K-O.D",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "versoes/interna/logica/",
+        "funcionamento-real/"
+      ]
+    },
+    "kor": {
+      "ia": "K-O.R",
+      "funcao": "cameras, imagens, visual e construcao",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "konversa": {
+      "ia": "K-ONVERSA",
+      "funcao": "toda voz, conversa, mensagens e pronuncia",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "index.html (dicionario de pronuncia)",
+        "funcionamento-real/"
+      ]
+    },
+    "keditor": {
+      "ia": "K-EDITOR",
+      "funcao": "imagem e video",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "sok": {
+      "ia": "S.O.K",
+      "funcao": "sistema operacional, controla tudo",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "forja": {
+      "ia": "FORJA",
+      "funcao": "gera, cria, constroi e instala",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "k-onvertor/",
+        "funcionamento-real/"
+      ]
+    },
+    "omega": {
+      "ia": "OMEGA",
+      "funcao": "executa e conclui",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "sistemak": {
+      "ia": "SISTEMA K",
+      "funcao": "documentos e servicos",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "ktp": {
+      "ia": "K-TP",
+      "funcao": "treinamento personalizado e treina as IAs",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "versoes/interna/treinamento/",
+        "funcionamento-real/"
+      ]
+    },
+    "kafortunado": {
+      "ia": "K-AFORTUNADO",
+      "funcao": "financas e empreendedorismo",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "kalma": {
+      "ia": "K-ALMA",
+      "funcao": "saude e beleza",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "kloja": {
+      "ia": "K.L",
+      "funcao": "so vende, a loja",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "komfome": {
+      "ia": "K-OMFOME",
+      "funcao": "so comida",
+      "arquivos": 103,
+      "bytes": 96879,
+      "pastas": {
+        "funcionamento-real": 103
+      },
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "klone": {
+      "ia": "K-LONE",
+      "funcao": "clona e recria personalizado, sem plagio",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "kod": {
+      "ia": "K-O.D",
+      "funcao": "linguagem propria KORVIL",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "linguagem/",
+        "funcionamento-real/"
+      ]
+    }
+  },
+  "arquivos": [
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/README.md",
+      "tamanho": 299,
+      "sha": "7599134ff06aee05690436135de600dbcd686367",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/buscador-importador.js",
+      "tamanho": 256,
+      "sha": "b3ebe35bec333bcd2015940f80ba6b0168113fc5",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/buscador-importador.py",
+      "tamanho": 797,
+      "sha": "23c5337ee4ecaaac7af81d35b7e43d0f5349345d",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/compactacao.js",
+      "tamanho": 237,
+      "sha": "26e9c058fb61a097287f6cc7376ad23758b883bd",
+      "dona": "alfa",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/corretor-identificador.js",
+      "tamanho": 309,
+      "sha": "3455f69b1eda437fc5993fc07e3b5ea066878988",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/index.html",
+      "tamanho": 3628,
+      "sha": "01bb987cc2539fa41518f544801101f8bbebd468",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "pagina",
+      "extensao": "html",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/konector.js",
+      "tamanho": 204,
+      "sha": "b0637f3622d42b09c8b9a47ddc5490c3c9e03401",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/manifesto.json",
+      "tamanho": 1315,
+      "sha": "dee16afdc7928085bf3f9a4ed524131198cf1179",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/nucleo.js",
+      "tamanho": 2493,
+      "sha": "062922e2975e8f71d764b2da73f7327e1cab81f6",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/cardapio/buscar-prato.js",
+      "tamanho": 643,
+      "sha": "c0d2be065e830bcbcde0436014468d79315623d4",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/cardapio/buscar-prato.py",
+      "tamanho": 399,
+      "sha": "1d2e26c673434faf7dd49bfa6adfdabc40f55155",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/cardapio/buscar-prato.schema.json",
+      "tamanho": 185,
+      "sha": "cba9c5bb0efc601448d6cd6c3afad4003c2a9c11",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/cardapio/detalhe-prato.js",
+      "tamanho": 648,
+      "sha": "9be102835dee13b01779fdba4ac1553aa1a8e2c6",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/cardapio/detalhe-prato.py",
+      "tamanho": 402,
+      "sha": "a7a0d3a1e79c14b9f065c5f91acc84aa72636e42",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/cardapio/detalhe-prato.schema.json",
+      "tamanho": 186,
+      "sha": "59fe8548a68a1fd18359caa8f98c9cf20687d546",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/cardapio/ingredientes.js",
+      "tamanho": 643,
+      "sha": "b76dbd4ef570a449f92329ee13013663ffdd6c39",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/cardapio/ingredientes.py",
+      "tamanho": 399,
+      "sha": "f262600208fb3f6af1939e563dad59502208c37a",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/cardapio/ingredientes.schema.json",
+      "tamanho": 185,
+      "sha": "fda19179004ee98fea8b9b0e92d7cf142aeff832",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/cardapio/listar-cardapio.js",
+      "tamanho": 658,
+      "sha": "74b3a0950edf2dd9ae0a9661c731b1f1f42c9d95",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/cardapio/listar-cardapio.py",
+      "tamanho": 408,
+      "sha": "ec0fe7f994d44ed52df2d8f9ecdec622f84d45cd",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/cardapio/listar-cardapio.schema.json",
+      "tamanho": 188,
+      "sha": "265306111d49b0dd844d32a71500eef9cf1a29f7",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/cardapio/preco-prato.js",
+      "tamanho": 638,
+      "sha": "a3ed832145167531828fbbef05d6bec86550f4f6",
+      "dona": "kafortunado",
+      "combinadas": [
+        "komfome"
+      ],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/cardapio/preco-prato.py",
+      "tamanho": 396,
+      "sha": "adf9e65eb87ce992e96b1dd2437f4f925dc19ddd",
+      "dona": "kafortunado",
+      "combinadas": [
+        "komfome"
+      ],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/cardapio/preco-prato.schema.json",
+      "tamanho": 184,
+      "sha": "f21c8a90597f1066bef22e693463592b6959136f",
+      "dona": "kafortunado",
+      "combinadas": [
+        "komfome"
+      ],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/pedidos/cancelar-pedido-comida.js",
+      "tamanho": 689,
+      "sha": "ed0a995f79e0623fb5013c60da30b439fba2a7cb",
+      "dona": "kloja",
+      "combinadas": [
+        "komfome"
+      ],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/pedidos/cancelar-pedido-comida.py",
+      "tamanho": 427,
+      "sha": "50be017b5d6bfabaf1ed3e443f0e9d597cc4d9df",
+      "dona": "kloja",
+      "combinadas": [
+        "komfome"
+      ],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/pedidos/cancelar-pedido-comida.schema.json",
+      "tamanho": 194,
+      "sha": "a6ba21b1ec9ba1a1c43f01285abccbaa64e4b2a8",
+      "dona": "kloja",
+      "combinadas": [
+        "komfome"
+      ],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/pedidos/carrinho-comida.js",
+      "tamanho": 654,
+      "sha": "8e7bdd3291c8693e42649f020618453324b8c8fe",
+      "dona": "kloja",
+      "combinadas": [
+        "komfome"
+      ],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/pedidos/carrinho-comida.py",
+      "tamanho": 406,
+      "sha": "c001e9d275e65ab06d32086dd87cac405369897f",
+      "dona": "kloja",
+      "combinadas": [
+        "komfome"
+      ],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/pedidos/carrinho-comida.schema.json",
+      "tamanho": 187,
+      "sha": "3659cdcf25dbef5136b37ebef3d6c9cc451492ad",
+      "dona": "kloja",
+      "combinadas": [
+        "komfome"
+      ],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/pedidos/fechar-pedido-comida.js",
+      "tamanho": 679,
+      "sha": "62c4f2fbf5245602cd0d039d48a899d21c5df677",
+      "dona": "kloja",
+      "combinadas": [
+        "komfome"
+      ],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/pedidos/fechar-pedido-comida.py",
+      "tamanho": 421,
+      "sha": "41cb8a2ca21e7b81b21ed8002a1fbdfd89677f50",
+      "dona": "kloja",
+      "combinadas": [
+        "komfome"
+      ],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/pedidos/fechar-pedido-comida.schema.json",
+      "tamanho": 192,
+      "sha": "abfd7ac7a669b43af5980ab571cfeac720f9445b",
+      "dona": "kloja",
+      "combinadas": [
+        "komfome"
+      ],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/pedidos/historico-comida.js",
+      "tamanho": 659,
+      "sha": "dae3956b64460bcd1683c6cca8c3197f89d274f8",
+      "dona": "kloja",
+      "combinadas": [
+        "komfome"
+      ],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/pedidos/historico-comida.py",
+      "tamanho": 409,
+      "sha": "c0397102d12a36b4ccf3f0f095589950c0684438",
+      "dona": "kloja",
+      "combinadas": [
+        "komfome"
+      ],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/pedidos/historico-comida.schema.json",
+      "tamanho": 188,
+      "sha": "b7127d3e06407af53dc561a69b375f5d06c226cf",
+      "dona": "kloja",
+      "combinadas": [
+        "komfome"
+      ],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/pedidos/status-pedido-comida.js",
+      "tamanho": 679,
+      "sha": "8b514961a757254493f2056d530d7c13ad6fdc08",
+      "dona": "kloja",
+      "combinadas": [
+        "komfome"
+      ],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/pedidos/status-pedido-comida.py",
+      "tamanho": 421,
+      "sha": "806a2b55005e9056c27d9399dc1056beebdf1f16",
+      "dona": "kloja",
+      "combinadas": [
+        "komfome"
+      ],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/pedidos/status-pedido-comida.schema.json",
+      "tamanho": 192,
+      "sha": "db14d659521731d8ff3619cfad7a35d26ae5cd6d",
+      "dona": "kloja",
+      "combinadas": [
+        "komfome"
+      ],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/cozinha/estoque-ingredientes.js",
+      "tamanho": 679,
+      "sha": "05cbba6b506ecf3738ca8a186461b8724430ce3c",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/cozinha/estoque-ingredientes.py",
+      "tamanho": 421,
+      "sha": "142b3bfae5c91ca0ecfbf348d738986b22763f07",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/cozinha/estoque-ingredientes.schema.json",
+      "tamanho": 192,
+      "sha": "d8789cf997f153e9c77eff87dda2a0fd81ece999",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/cozinha/fila-cozinha.js",
+      "tamanho": 639,
+      "sha": "74c1be48b5fa25f3feb7eb1ce8525da0bc0c712a",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/cozinha/fila-cozinha.py",
+      "tamanho": 397,
+      "sha": "2a765ab2d864cd7128200249a2005071b16c7356",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/cozinha/fila-cozinha.schema.json",
+      "tamanho": 184,
+      "sha": "31cb946f94aeb6faf032a5bb531910be82368238",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/cozinha/lista-compras.js",
+      "tamanho": 644,
+      "sha": "9a38ed8500ee4f5088b432ee34059800324705d7",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/cozinha/lista-compras.py",
+      "tamanho": 400,
+      "sha": "94dde067ca9f239adf202b0531cb6b53e93f0d72",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/cozinha/lista-compras.schema.json",
+      "tamanho": 185,
+      "sha": "3270638c8b2a1262b05cdab8115a164cc5b7876e",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/cozinha/receita-base.js",
+      "tamanho": 639,
+      "sha": "b2bd9045384e5ddfc5f855992af7daaa35e40c11",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/cozinha/receita-base.py",
+      "tamanho": 397,
+      "sha": "43fd5ee1e6fb5bc1abf97105504ae7873b3106a8",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/cozinha/receita-base.schema.json",
+      "tamanho": 184,
+      "sha": "b2abe4a401df368252557d86730de37b497fbb56",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/cozinha/tempo-preparo.js",
+      "tamanho": 644,
+      "sha": "b1a2ff4c94ab69cb31634384f6ff8f4f7768b8a7",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/cozinha/tempo-preparo.py",
+      "tamanho": 400,
+      "sha": "0752906484e0ed242f63e8c2c3c265ccfc005636",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/cozinha/tempo-preparo.schema.json",
+      "tamanho": 185,
+      "sha": "8ab72399ffe33e335b53911686e6fc18772228fe",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/entrega/avaliacao-prato.js",
+      "tamanho": 654,
+      "sha": "f408746f6e4acc0a4af84cd267b234ac25b52f7c",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/entrega/avaliacao-prato.py",
+      "tamanho": 406,
+      "sha": "215c2b649e72056ccdb300e23edecb474696a0e6",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/entrega/avaliacao-prato.schema.json",
+      "tamanho": 187,
+      "sha": "d86ab01629560609912f5b3d7d5ad702cffe09de",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/entrega/backup-comida.js",
+      "tamanho": 644,
+      "sha": "bf2b27b555ed696e7bb4c4682c3e0f84718cb67e",
+      "dona": "alfa",
+      "combinadas": [
+        "komfome"
+      ],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/entrega/backup-comida.py",
+      "tamanho": 400,
+      "sha": "ae717715ff75cff77e6a7de5c032437c30ee553a",
+      "dona": "alfa",
+      "combinadas": [
+        "komfome"
+      ],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/entrega/backup-comida.schema.json",
+      "tamanho": 185,
+      "sha": "00cba235a9a64be99ed5ec20d52bb40ad500065e",
+      "dona": "alfa",
+      "combinadas": [
+        "komfome"
+      ],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/entrega/endereco-entrega-comida.js",
+      "tamanho": 694,
+      "sha": "b819ede7d329583fce46c111d55377df359b1ec1",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/entrega/endereco-entrega-comida.py",
+      "tamanho": 430,
+      "sha": "8acc2d9a97fff0ba331f93f4b9b6a717fb6aabbc",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/entrega/endereco-entrega-comida.schema.json",
+      "tamanho": 195,
+      "sha": "7e153db9a73c321248538e83f9dde1750df9a513",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/entrega/taxa-entrega.js",
+      "tamanho": 639,
+      "sha": "7f3151653d2cd0d2ff80c9000fc9ceb52c60cce8",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/entrega/taxa-entrega.py",
+      "tamanho": 397,
+      "sha": "4f86e6006137685b9644427994f09ee8b2fe0788",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/entrega/taxa-entrega.schema.json",
+      "tamanho": 184,
+      "sha": "d5c8277fb752ebef932d61230770e1e2b36181d8",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/entrega/tempo-entrega.js",
+      "tamanho": 644,
+      "sha": "47a450141e6b30f35bc189735cb4f5a329b72529",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/entrega/tempo-entrega.py",
+      "tamanho": 400,
+      "sha": "44bdf7433efded323efddd281bc0384f5dd6bd22",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/modulos/entrega/tempo-entrega.schema.json",
+      "tamanho": 185,
+      "sha": "0f75365c2cc56a3d30c4e9373b19c52973944d24",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/testes/cardapio-buscar-prato.md",
+      "tamanho": 159,
+      "sha": "a8ccec3907f1a7cc9af4537aa7dde6a564050a23",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/testes/cardapio-detalhe-prato.md",
+      "tamanho": 161,
+      "sha": "ab78c94880e4935602216ca4ed44d8bfe7fbff9e",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/testes/cardapio-ingredientes.md",
+      "tamanho": 159,
+      "sha": "4c13fd502c711daf8b58aa8854d791955703d5a4",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/testes/cardapio-listar-cardapio.md",
+      "tamanho": 165,
+      "sha": "5adeeba21f387699287f6b605b628dff352f1cc7",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/testes/cardapio-preco-prato.md",
+      "tamanho": 157,
+      "sha": "5f3f085812ee6cc6218248b0699ba5470c85c8f9",
+      "dona": "kafortunado",
+      "combinadas": [
+        "komfome"
+      ],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/testes/cozinha-estoque-ingredientes.md",
+      "tamanho": 175,
+      "sha": "48e0334cade5c1930f6b3398e7a19800d2c092b7",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/testes/cozinha-fila-cozinha.md",
+      "tamanho": 159,
+      "sha": "ff45bf1b96aed487be8421991c2b3076f41ae164",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/testes/cozinha-lista-compras.md",
+      "tamanho": 161,
+      "sha": "a97ef8852b22152a5d00225d105662709bc9bd89",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/testes/cozinha-receita-base.md",
+      "tamanho": 159,
+      "sha": "ee0d36705be33c32dadbb0a9a45659b9c68cf87a",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/testes/cozinha-tempo-preparo.md",
+      "tamanho": 161,
+      "sha": "20d1e3cd5a7e56b7f711593b9303335fad17c7ef",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/testes/entrega-avaliacao-prato.md",
+      "tamanho": 165,
+      "sha": "a52f5839c90f1c9d7dc14c9cd8f79d99efe6a93e",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/testes/entrega-backup-comida.md",
+      "tamanho": 161,
+      "sha": "727bfb64d62bc8b0322ccde8ad35ed0b2206dc9f",
+      "dona": "alfa",
+      "combinadas": [
+        "komfome"
+      ],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/testes/entrega-endereco-entrega-comida.md",
+      "tamanho": 181,
+      "sha": "833dd1fae547db43b77fdeacb3b4ec69843b6ca0",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/testes/entrega-taxa-entrega.md",
+      "tamanho": 159,
+      "sha": "68ac7aa33a97dc9875be3422c3851bac21099130",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/testes/entrega-tempo-entrega.md",
+      "tamanho": 161,
+      "sha": "12feaa1184f92194859930943ba010f1aac816cf",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/testes/pedidos-cancelar-pedido-comida.md",
+      "tamanho": 179,
+      "sha": "d108bfd8b777be75b880262c7597bc34688d820e",
+      "dona": "kloja",
+      "combinadas": [
+        "komfome"
+      ],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/testes/pedidos-carrinho-comida.md",
+      "tamanho": 165,
+      "sha": "c27cf6ab11f0de1b39a9082e3ee945a313a49886",
+      "dona": "kloja",
+      "combinadas": [
+        "komfome"
+      ],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/testes/pedidos-fechar-pedido-comida.md",
+      "tamanho": 175,
+      "sha": "e4ddf501e8a055ffa612ceb39603d52f1ea7a4e1",
+      "dona": "kloja",
+      "combinadas": [
+        "komfome"
+      ],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/testes/pedidos-historico-comida.md",
+      "tamanho": 167,
+      "sha": "71e26e42026aed2705a6ba2f5a08ca6945e4b5b5",
+      "dona": "kloja",
+      "combinadas": [
+        "komfome"
+      ],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/testes/pedidos-status-pedido-comida.md",
+      "tamanho": 175,
+      "sha": "5fc91dd966da9c442893c4b3d51512f537ca1488",
+      "dona": "kloja",
+      "combinadas": [
+        "komfome"
+      ],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/reconhecimento-geral/README.md",
+      "tamanho": 836,
+      "sha": "56c05784840a76f7bd060d6b7f8a52ca0cf82078",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/reconhecimento-geral/cerebro-aprendizado.js",
+      "tamanho": 1503,
+      "sha": "d8872329be8f417d48420ac08ae3e45d090de627",
+      "dona": "alfa",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/reconhecimento-geral/cerebro-aprendizado.py",
+      "tamanho": 934,
+      "sha": "f4020ad7a6a91c4adf7f46bde01719dbae5350ee",
+      "dona": "alfa",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/reconhecimento-geral/identificador-intencao.js",
+      "tamanho": 1212,
+      "sha": "51bb1e1e50281fc4ef37bde36dc9f1ce2ebd0386",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/reconhecimento-geral/identificador-intencao.py",
+      "tamanho": 1078,
+      "sha": "eab2cae7d43f0273fc9a8974208535e4c3b7a6d5",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/reconhecimento-geral/index.html",
+      "tamanho": 12927,
+      "sha": "9f0116f0585f8d0d737b006430aaeac1b756dc3e",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "pagina",
+      "extensao": "html",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/reconhecimento-geral/indice-criacoes.json",
+      "tamanho": 3618,
+      "sha": "a74e6c3bc06791ff8a68b6487985b00339db4db0",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/reconhecimento-geral/kod-konector-tempo-real.js",
+      "tamanho": 1843,
+      "sha": "8f178bf4f87b2cb549715c3bbb5a67d0396cf1ec",
+      "dona": "kod",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/reconhecimento-geral/manifesto-aprendizado.json",
+      "tamanho": 4814,
+      "sha": "ada035542e501011f0c2cec3f90feaff29b9d1f3",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/reconhecimento-geral/manifesto-reconhecimento.json",
+      "tamanho": 2425,
+      "sha": "3d9288014587c79613681f85e15a2f0721ea2fc8",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/reconhecimento-geral/mapa-geral.js",
+      "tamanho": 12646,
+      "sha": "c3c18021af9ce287b335ef52368a2b8b82406a4f",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/reconhecimento-geral/mapa-geral.json",
+      "tamanho": 12626,
+      "sha": "84bac6878f88260be0f13d9e07c45f28b1185729",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/reconhecimento-geral/teste-reconhecimento.mjs",
+      "tamanho": 570,
+      "sha": "2d146d226b6619bd897ab5c36cddc15fe2fc9cc8",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "mjs",
+      "conteudoLido": false
+    },
+    {
+      "repo": "komfome",
+      "caminho": "funcionamento-real/reconhecimento-geral/treinamento-da-ia.json",
+      "tamanho": 2012,
+      "sha": "425866e3bdef3f66cfea3a44ae7989ba78996695",
+      "dona": "komfome",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    }
+  ],
+  "funcoes": [],
+  "criacoes": [
+    {
+      "repo": "alfa",
+      "dona": "alfa",
+      "caminho": "laboratorio/renderizador.html"
+    },
+    {
+      "repo": "alfa",
+      "dona": "alfa",
+      "caminho": "prompt-master/"
+    },
+    {
+      "repo": "alfa",
+      "dona": "alfa",
+      "caminho": "cerebro/"
+    },
+    {
+      "repo": "alfa",
+      "dona": "alfa",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "kai",
+      "dona": "kai",
+      "caminho": "prompt-master/index.html"
+    },
+    {
+      "repo": "kai",
+      "dona": "kai",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "kbd",
+      "dona": "kbd",
+      "caminho": "versoes/interna/logica/"
+    },
+    {
+      "repo": "kbd",
+      "dona": "kbd",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "kor",
+      "dona": "kor",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "konversa",
+      "dona": "konversa",
+      "caminho": "index.html (dicionario de pronuncia)"
+    },
+    {
+      "repo": "konversa",
+      "dona": "konversa",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "keditor",
+      "dona": "keditor",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "sok",
+      "dona": "sok",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "forja",
+      "dona": "forja",
+      "caminho": "k-onvertor/"
+    },
+    {
+      "repo": "forja",
+      "dona": "forja",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "omega",
+      "dona": "omega",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "sistemak",
+      "dona": "sistemak",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "ktp",
+      "dona": "ktp",
+      "caminho": "versoes/interna/treinamento/"
+    },
+    {
+      "repo": "ktp",
+      "dona": "ktp",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "kafortunado",
+      "dona": "kafortunado",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "kalma",
+      "dona": "kalma",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "kloja",
+      "dona": "kloja",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "komfome",
+      "dona": "komfome",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "klone",
+      "dona": "klone",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "kod",
+      "dona": "kod",
+      "caminho": "linguagem/"
+    },
+    {
+      "repo": "kod",
+      "dona": "kod",
+      "caminho": "funcionamento-real/"
+    }
+  ],
+  "resumo": {
+    "repositorios": 17,
+    "arquivos": 103,
+    "funcoes": 0,
+    "criacoes": 26,
+    "conteudosLidos": 0
+  },
+  "nota": "Indice inicial gerado do que ja e conhecido deste repositorio e das criacoes das 17 IAs. Ao abrir a pagina, o indexador le a arvore real dos 17 repositorios e atualiza este entendimento automaticamente."
+}
