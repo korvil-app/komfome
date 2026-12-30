@@ -1,0 +1,12 @@
+{
+  "funcao": "buscar-prato",
+  "categoria": "cardapio",
+  "dona": "K-OMFOME",
+  "entrada": {
+    "type": "string"
+  },
+  "saida": {
+    "ok": "boolean",
+    "resultado": "string"
+  }
+}

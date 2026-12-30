@@ -1,0 +1,12 @@
+{
+  "funcao": "fila-cozinha",
+  "categoria": "cozinha",
+  "dona": "K-OMFOME",
+  "entrada": {
+    "type": "string"
+  },
+  "saida": {
+    "ok": "boolean",
+    "resultado": "string"
+  }
+}

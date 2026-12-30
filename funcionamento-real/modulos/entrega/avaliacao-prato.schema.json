@@ -1,0 +1,12 @@
+{
+  "funcao": "avaliacao-prato",
+  "categoria": "entrega",
+  "dona": "K-OMFOME",
+  "entrada": {
+    "type": "string"
+  },
+  "saida": {
+    "ok": "boolean",
+    "resultado": "string"
+  }
+}

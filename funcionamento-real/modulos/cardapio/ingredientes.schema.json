@@ -1,0 +1,12 @@
+{
+  "funcao": "ingredientes",
+  "categoria": "cardapio",
+  "dona": "K-OMFOME",
+  "entrada": {
+    "type": "string"
+  },
+  "saida": {
+    "ok": "boolean",
+    "resultado": "string"
+  }
+}

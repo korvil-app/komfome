@@ -1,0 +1,12 @@
+{
+  "funcao": "fechar-pedido-comida",
+  "categoria": "pedidos",
+  "dona": "K-OMFOME",
+  "entrada": {
+    "type": "string"
+  },
+  "saida": {
+    "ok": "boolean",
+    "resultado": "string"
+  }
+}
