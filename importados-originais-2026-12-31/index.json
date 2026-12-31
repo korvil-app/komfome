@@ -1,0 +1,14 @@
+{
+ "repo": "komfome",
+ "data": "2026-12-31",
+ "arquivos": [
+  "bibliotecas-todos-repos-v1/komfome/biblioteca-korvil/README.md",
+  "bibliotecas-todos-repos-v1/komfome/biblioteca-korvil/index.html",
+  "estruturario/biblioteca/01-ias-09-extensoes-k-l-loja-e-k-omfome.html",
+  "estruturario/biblioteca/04-extensoes-02-k-omfome.html",
+  "estruturario/biblioteca/08-loja-comida-04-k-omfome-restaurantes.html",
+  "estruturario/biblioteca/08-loja-comida-05-k-omfome-cardapios.html",
+  "estruturario/biblioteca/08-loja-comida-06-k-omfome-delivery.html",
+  "korvil-pesquisa-combinada-v1/repos/komfome/chamada-pesquisa.js"
+ ]
+}
